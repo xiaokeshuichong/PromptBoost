@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -19,4 +19,11 @@ const standalone = html
 
 await mkdir(resolve(root, "dist"), { recursive: true });
 await writeFile(resolve(root, "dist", "PromptBoost-standalone.html"), standalone, "utf8");
+
+const siteRoot = resolve(root, "_site");
+const siteFiles = ["index.html", "styles.css", "core.js", "app.js", "sw.js", "manifest.webmanifest", "icon.svg", ".nojekyll"];
+await mkdir(siteRoot, { recursive: true });
+await Promise.all(siteFiles.map(file => copyFile(resolve(root, file), resolve(siteRoot, file))));
+
 console.log(`Built dist/PromptBoost-standalone.html (${Buffer.byteLength(standalone)} bytes)`);
+console.log(`Built _site/ (${siteFiles.length} runtime files)`);
