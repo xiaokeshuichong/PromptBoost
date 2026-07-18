@@ -1,6 +1,13 @@
 # PromptBoost
 
+[![CI](https://github.com/xiaokeshuichong/PromptBoost/actions/workflows/ci.yml/badge.svg)](https://github.com/xiaokeshuichong/PromptBoost/actions/workflows/ci.yml)
+[![GitHub Pages](https://github.com/xiaokeshuichong/PromptBoost/actions/workflows/pages.yml/badge.svg)](https://xiaokeshuichong.github.io/PromptBoost/)
+[![Release](https://img.shields.io/github/v/release/xiaokeshuichong/PromptBoost)](https://github.com/xiaokeshuichong/PromptBoost/releases/latest)
+[![License](https://img.shields.io/github/license/xiaokeshuichong/PromptBoost)](LICENSE)
+
 本地优先、可离线运行的 AI 工作流配置管理器。用一份任务配置生成 Codex、Claude、ChatGPT 和 DeepSeek 的不同提示格式，并统一管理变量、步骤、版本、测试输出和分享模板。
+
+**[在线使用 PromptBoost](https://xiaokeshuichong.github.io/PromptBoost/)** · **[下载离线版](https://github.com/xiaokeshuichong/PromptBoost/releases/latest)**
 
 ![PromptBoost](promptboost-preview.png)
 
