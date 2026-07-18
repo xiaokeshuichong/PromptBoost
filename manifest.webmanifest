@@ -1,0 +1,17 @@
+{
+  "name": "PromptBoost · AI 工作流配置管理器",
+  "short_name": "PromptBoost",
+  "description": "本地优先的 AI 工作流配置管理器",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f1",
+  "theme_color": "#171716",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

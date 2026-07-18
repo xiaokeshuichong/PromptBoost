@@ -1,0 +1,25 @@
+{
+  "name": "promptboost",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Local-first AI workflow configuration manager for Codex, Claude, ChatGPT and DeepSeek.",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check core.js && node --check app.js && node --check sw.js",
+    "test": "node --test tests/*.test.cjs",
+    "build": "node scripts/build.mjs",
+    "verify": "npm run check && npm test && npm run build"
+  },
+  "keywords": [
+    "prompt-manager",
+    "ai-workflow",
+    "codex",
+    "claude",
+    "chatgpt",
+    "deepseek",
+    "offline-first"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
